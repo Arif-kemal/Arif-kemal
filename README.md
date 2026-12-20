@@ -1,18 +1,18 @@
 <h3 align="center">Hello, I'm Arif Kemal Şeremet</h3>
 
 <p align="center">
-  <a href="https://www.python.org/">Python</a> ·
-  <a href="https://tc39.es/">JavaScript</a> ·
-  <a href="https://www.open-std.org/jtc1/sc22/wg21/">C++</a> ·
-  <a href="https://www.open-std.org/jtc1/sc22/wg14/">C</a> ·
-  <a href="https://dev.java/">Java</a> ·
-  <a href="https://www.gnu.org/software/bash/bash.html">Bash</a><br>
-  <a href="https://html.spec.whatwg.org/">HTML</a> ·
-  <a href="https://www.w3.org/Style/CSS/">CSS</a> ·
-  <a href="https://nodejs.org/">Node.js</a> ·
-  <a href="https://www.kernel.org/">Linux</a> ·
-  <a href="https://git-scm.com/">Git</a> ·
-  <a href="https://www.docker.com/">Docker</a>
+  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py" width="36" height="36" alt="Python"></a>
+  <a href="https://tc39.es/" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="36" height="36" alt="JavaScript"></a>
+  <a href="https://www.open-std.org/jtc1/sc22/wg21/" title="C++"><img src="https://skillicons.dev/icons?i=cpp" width="36" height="36" alt="C++"></a>
+  <a href="https://www.open-std.org/jtc1/sc22/wg14/" title="C"><img src="https://skillicons.dev/icons?i=c" width="36" height="36" alt="C"></a>
+  <a href="https://dev.java/" title="Java"><img src="https://skillicons.dev/icons?i=java" width="36" height="36" alt="Java"></a>
+  <a href="https://www.gnu.org/software/bash/bash.html" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="36" height="36" alt="Bash"></a><br>
+  <a href="https://html.spec.whatwg.org/" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="36" height="36" alt="HTML"></a>
+  <a href="https://www.w3.org/Style/CSS/" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="36" height="36" alt="CSS"></a>
+  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="36" height="36" alt="Node.js"></a>
+  <a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="36" height="36" alt="Linux"></a>
+  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="36" height="36" alt="Git"></a>
+  <a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="36" height="36" alt="Docker"></a>
 </p>
 
 <p align="center">
